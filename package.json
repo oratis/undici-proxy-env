@@ -1,0 +1,48 @@
+{
+  "name": "undici-proxy-env",
+  "version": "1.0.0",
+  "description": "Make Node's built-in fetch honor HTTP(S)_PROXY — and survive the Clash/corporate-proxy response mangling that silently breaks LLM SDKs.",
+  "type": "module",
+  "main": "index.mjs",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.mjs"
+    }
+  },
+  "files": [
+    "index.mjs",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "undici",
+    "fetch",
+    "proxy",
+    "https_proxy",
+    "http_proxy",
+    "clash",
+    "anthropic",
+    "openai",
+    "llm",
+    "node"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "undici": "^8.5.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "oratis",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oratis/undici-proxy-env.git"
+  },
+  "homepage": "https://github.com/oratis/undici-proxy-env#readme"
+}
